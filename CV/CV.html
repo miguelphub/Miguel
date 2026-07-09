@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miguel Sambrano | Portfolio Interactivo Avanzado</title>
+    <link rel="stylesheet" href="CSS/CV.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader">
+            <div class="inner one"></div>
+            <div class="inner two"></div>
+            <div class="inner three"></div>
+        </div>
+        <div class="loading-text">INICIALIZANDO SISTEMA...</div>
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div id="scroll-progress"></div>
+
+    <canvas id="particles-bg"></canvas>
+
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="nav-logo">Miguel<span class="highlight">Sambrano</span>.</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="hover-target">Inicio</a></li>
+                <li><a href="#perfil" class="hover-target">Perfil</a></li>
+                <li><a href="#experiencia" class="hover-target">Experiencia</a></li>
+                <li><a href="#educacion" class="hover-target">Educación</a></li>
+                <li><a href="#habilidades" class="hover-target">Habilidades</a></li>
+                <li><a href="#contacto" class="btn-outline hover-target">Contactar</a></li>
+            </ul>
+            <div class="menu-btn hover-target" id="menuBtn" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title glitch animate-up" data-text="MIGUEL SAMBRANO">MIGUEL<br>SAMBRANO</h1>
+            <div class="typewriter-box animate-up">
+                <span id="typewriter-text"></span><span class="blink">_</span>
+            </div>
+            
+            <div class="hero-stats animate-up">
+                <div class="stat-item">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <div>
+                        <span class="counter" data-target="2">0</span><span></span>
+                        <p>Años de Experiencia</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <div>
+                        <span class="counter" data-target="1">0</span>
+                        <p>Título Académico</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-code"></i>
+                    <div>
+                        <span class="counter" data-target="15">0</span><span>+</span>
+                        <p>Procesos Optimizados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <p>DESCUBRIR MÁS</p>
+            <i class="fa-solid fa-chevron-down bounce"></i>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="perfil" class="section-padding">
+            <div class="section-header animate-up">
+                <span class="section-subtitle">01. Conóceme</span>
+                <h2 class="section-title">Resumen Profesional</h2>
+            </div>
+            
+            <div class="profile-grid">
+                <div class="profile-text tilt-card animate-up">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>Soy una persona responsable, íntegra y orientada a resultados, con facilidad para aprender, adaptarme a nuevos entornos y asumir retos con rapidez. Me caracterizo por la organización, la atención al detalle y el compromiso con la mejora continua, manteniendo siempre un enfoque profesional y de servicio.</p>
+                    <p>Cuento con experiencia en procesos administrativos, compras, control documental, inventarios y coordinación con proveedores, donde he contribuido a optimizar procesos mediante el uso de Excel avanzado y herramientas de automatización. Además, poseo conocimientos en JavaScript, HTML, CSS y VBA, que me han permitido desarrollar soluciones para reducir tiempos de trabajo y minimizar errores operativos.</p>
+                    <p>Actualmente curso el segundo semestre de Ingeniería en Sistemas, complementando mi formación con aprendizaje constante y el desarrollo de habilidades tecnológicas. Busco integrarme a una institución bancaria donde pueda aportar análisis, organización, innovación y un servicio de calidad, al mismo tiempo que continúo creciendo profesionalmente.</p>
+                </div>
+                
+                <div class="contact-card tilt-card animate-up">
+                    <h3>Detalles de Contacto</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:miguel.smke@gmail.com" class="hover-target">miguel.smke@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span>Teléfonos</span>
+                                <p>+502 3680-6424<br>+502 3678-9350</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span>Ubicación</span>
+                                <p>Colonia La Esperanza, Zona 10<br>Mixco, Guatemala</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia" class="section-padding">
+            <div class="section-header animate-up">
+                <span class="section-subtitle">02. Trayectoria</span>
+                <h2 class="section-title">Experiencia Laboral</h2>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-block animate-up">
+                    <div class="timeline-icon"><i class="fa-solid fa-cart-flatbed"></i></div>
+                    <div class="timeline-content tilt-card">
+                        <span class="date-badge">26/06/2025 - 31/06/2026</span>
+                        <h3 class="role">Asistente de Compras</h3>
+                        <h4 class="company">KMS APPAREL</h4>
+                        <p class="description">Brindé apoyo al departamento de compras en la gestión y seguimiento de adquisiciones para la producción. Fui responsable del control documental, la coordinación con proveedores y diferentes áreas internas, así como de la elaboración de reportes en Excel para optimizar procesos administrativos y mejorar la eficiencia operativa. También participé en el control de inventarios y en el seguimiento del abastecimiento de materiales.</p>
+                        <div class="tags">
+                            <span>Gestión de Órdenes</span>
+                            <span>Seguimiento a Proveedores</span>
+                            <span>Control Documental</span>
+                        </div>
+                        <ul class="achievements">
+                            <li>Cotización y negociación estratégica directa con proveedores.</li>
+                            <li>Auditoría y control de facturas e ingresos documentales.</li>
+                        </ul>
+                        
+                        <a href="https://miguelphub.github.io/SMKE-KMS/inicio.html" target="_blank" rel="noopener noreferrer" class="link-page">
+                            <center>
+                                <h4 class="company">Ver página creada</h4>
+                            </center>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="timeline-block animate-up">
+                    <div class="timeline-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+                    <div class="timeline-content tilt-card">
+                        <span class="date-badge">14/10/2024 - 25/06/2025</span>
+                        <h3 class="role">Asistente de Bodega</h3>
+                        <h4 class="company">KMH APPAREL</h4>
+                        <p class="description">Responsable de la recepción, inspección y control de accesorios destinados a producción, verificando cantidades, códigos, medidas, color, calidad y documentación para asegurar que cada material cumpliera con las especificaciones requeridas antes de su ingreso a bodega. Participé en la organización y control del inventario, el registro de entradas y salidas, el etiquetado y la preparación de materiales para las diferentes líneas de producción mediante conteos manuales.</p>
+                        <p class="description">Asimismo, brindé seguimiento a diferencias o faltantes en coordinación con proveedores y el departamento de compras, contribuyendo al abastecimiento oportuno y al correcto funcionamiento de las operaciones logísticas.</p>
+                        <div class="tags">
+                            <span>Inventarios</span>
+                            <span>Reportes Automatizados</span>
+                            <span>Logística</span>
+                        </div>
+                        <ul class="achievements">
+                            <li>Recepción y validación de accesorios (cantidades, calidad, documentación).</li>
+                            <li>Desarrollo de reportes de inventario automatizados.</li>
+                            <li>Coordinación de logística de carga, descarga y proveedores internos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="educacion" class="section-padding">
+            <div class="section-header animate-up">
+                <span class="section-subtitle">03. Formación</span>
+                <h2 class="section-title">Historial Académico</h2>
+            </div>
+
+            <div class="education-grid">
+                <div class="edu-card tilt-card animate-up">
+                    <div class="edu-level">Educación Superior</div>
+                    <h3 class="university">Universidad Mariano Gálvez de Guatemala</h3>
+                    <div class="degree-item">
+                        <div class="degree-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div>
+                            <h4>Ingeniería en Sistemas de Información y Ciencias de la Computación</h4>
+                            <span class="edu-year">Proyección: 2026</span>
+                        </div>
+                    </div>
+                    <div class="degree-item mt-3">
+                        <div class="degree-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                        <div>
+                            <h4>Licenciatura en Ciencias Jurídicas y Sociales</h4>
+                            <span class="edu-year">Proyección: 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="edu-card tilt-card animate-up">
+                    <div class="edu-level">Diversificado y Básica</div>
+                    
+                    <div class="degree-item">
+                        <div class="degree-icon"><i class="fa-solid fa-robot"></i></div>
+                        <div>
+                            <h4>Liceo Canadiense Guatemala</h4>
+                            <p>Bachillerato en Ciencias y Letras con Orientación en Computación y Diplomado en Robótica <span>(2023-2024)</span></p>
+                            <p>Perito Contador con Orientación en Computación <span>(2022)</span></p>
+                        </div>
+                    </div>
+                    
+                    <div class="degree-item mt-3">
+                        <div class="degree-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <div>
+                            <h4>INEBE - Licda. María M. Ponce de Véliz</h4>
+                            <p>Educación Básica Ocupacional. Orientación Industrial: Electricidad <span>(2019-2021)</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="edu-card tilt-card animate-up">
+                    <div class="edu-level">Educación Primaria</div>
+                    <div class="degree-item">
+                        <div class="degree-icon"><i class="fa-solid fa-school"></i></div>
+                        <div>
+                            <h4>Escuela Oficial Urbana Mixta Dra. María Isabel Escobar</h4>
+                            <span class="edu-year">2013 - 2018</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="section-padding">
+            <div class="section-header animate-up">
+                <span class="section-subtitle">04. Experiencia</span>
+                <h2 class="section-title">Matriz de Habilidades</h2>
+            </div>
+
+            <div class="skills-layout">
+                <div class="skills-column animate-up">
+                    <h3><i class="fa-solid fa-microchip"></i> Competencias Técnicas</h3>
+                    
+                    <div class="skill-bar-box">
+                        <div class="skill-labels"><span>Desarrollo de Sistemas Web</span><span class="percent">60%</span></div>
+                        <div class="progress-bg"><div class="progress-bar" data-width="60%"></div></div>
+                    </div>
+                    
+                    <div class="skill-bar-box">
+                        <div class="skill-labels"><span>Programación en VBA (Excel)</span><span class="percent">95%</span></div>
+                        <div class="progress-bg"><div class="progress-bar" data-width="95%"></div></div>
+                    </div>
+                    
+                    <div class="skill-bar-box">
+                        <div class="skill-labels"><span>Automatización de Procesos</span><span class="percent">88%</span></div>
+                        <div class="progress-bg"><div class="progress-bar" data-width="88%"></div></div>
+                    </div>
+
+                    <div class="skill-bar-box">
+                        <div class="skill-labels"><span>Gestión Documental e Inventarios</span><span class="percent">90%</span></div>
+                        <div class="progress-bg"><div class="progress-bar" data-width="90%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skills-column animate-up">
+                    <h3><i class="fa-solid fa-brain"></i> Competencias Cognitivas</h3>
+                    <div class="circle-grid">
+                        
+                        <div class="circle-wrap">
+                            <div class="circle" data-percent="95">
+                                <svg width="120" height="120">
+                                    <circle cx="60" cy="60" r="50" class="bg-circle"></circle>
+                                    <circle cx="60" cy="60" r="50" class="progress-circle"></circle>
+                                </svg>
+                                <div class="circle-inner">95%</div>
+                            </div>
+                            <span>Resolución Analítica</span>
+                        </div>
+
+                        <div class="circle-wrap">
+                            <div class="circle" data-percent="90">
+                                <svg width="120" height="120">
+                                    <circle cx="60" cy="60" r="50" class="bg-circle"></circle>
+                                    <circle cx="60" cy="60" r="50" class="progress-circle"></circle>
+                                </svg>
+                                <div class="circle-inner">90%</div>
+                            </div>
+                            <span>Gestión del Tiempo</span>
+                        </div>
+
+                        <div class="circle-wrap">
+                            <div class="circle" data-percent="100">
+                                <svg width="120" height="120">
+                                    <circle cx="60" cy="60" r="50" class="bg-circle"></circle>
+                                    <circle cx="60" cy="60" r="50" class="progress-circle"></circle>
+                                </svg>
+                                <div class="circle-inner">100%</div>
+                            </div>
+                            <span>Trabajo en Equipo</span>
+                        </div>
+
+                        <div class="circle-wrap">
+                            <div class="circle" data-percent="98">
+                                <svg width="120" height="120">
+                                    <circle cx="60" cy="60" r="50" class="bg-circle"></circle>
+                                    <circle cx="60" cy="60" r="50" class="progress-circle"></circle>
+                                </svg>
+                                <div class="circle-inner">98%</div>
+                            </div>
+                            <span>Atención al Detalle</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section-padding">
+    <div class="contact-wrapper tilt-card animate-up">
+        <div class="contact-info-form">
+            <h2>¿Deseas contactarme?</h2>
+            <p>Envíame un mensaje y hablemos sobre cómo mis habilidades en tecnología y administración pueden aportar valor a tu equipo.</p>
+        </div>
+
+        <form id="contactForm" class="cyber-form">
+            <button type="submit" class="submit-btn hover-target">
+                <span>ENVIAR MENSAJE</span>
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </form>
+    </div>
+</section>
+
+    </main>
+
+   <footer>
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2>Miguel Sambrano.</h2>
+            <p>
+                ¡Hola! Me apasiona fusionar la estrategia administrativa con el poder de la tecnología para resolver problemas reales. 
+                Cada día trabajo con entusiasmo para optimizar procesos y crear soluciones digitales que marquen una diferencia. 
+                ¡Gracias por pasar por aquí y conocer un poco sobre mí!
+            </p>
+        </div>
+        <center>
+            <div class="footer-socials">
+            <a href="https://www.facebook.com/miguel.sambrano.902604" target="_blank" rel="noopener noreferrer" class="social-btn hover-target" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/miguelnmms/" target="_blank" rel="noopener noreferrer" class="social-btn hover-target" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/miguel-neftaly-sambrano-vel%C3%A1sco-a18b9b364/" target="_blank" rel="noopener noreferrer" class="social-btn hover-target" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/miguelphub" target="_blank" rel="noopener noreferrer" class="social-btn hover-target" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+        </center>
+    </div>
+    <div class="footer-copyright">
+        <p>&copy; 2026 Miguel Sambrano. Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+    <script src="JS/CV.js"></script>
+</body>
+</html>
